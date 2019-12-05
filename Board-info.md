@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/dalor/KsiWarBot/master/images/info.png)
