@@ -2,7 +2,7 @@ Welcome to the KsiWarBot wiki!
 
 This is Telegram bot representation of [battleship game](https://en.wikipedia.org/wiki/Battleship_(game)).
 
-Official [KsiWarBot](t.me/ksiwarbot)
+Official [KsiWarBot](https://t.me/ksiwarbot)
 
 If you find bugs write them to issues.
 
